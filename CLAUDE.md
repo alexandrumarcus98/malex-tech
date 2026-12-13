@@ -1,6 +1,6 @@
 # malex.tech — Claude Code Project Guide
 
-Personal software developer site (`https://malex.tech` and `https://www.malex.tech`) built with Astro 6 + Tailwind CSS v4 and deployed on Cloudflare Workers Static Assets (`wrangler.jsonc`).
+Personal software developer site (`https://malex.tech` and `https://www.malex.tech`) built with Astro 7 + Tailwind CSS v4 and deployed on Cloudflare Workers Static Assets (`wrangler.jsonc`).
 
 ## Project Skills
 
