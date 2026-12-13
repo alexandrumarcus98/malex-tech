@@ -14,7 +14,7 @@ reviews:
   path_instructions:
     - path: "src/**"
       instructions: |
-        Check Astro 6 components, Tailwind v4 dark/light theme parity, accessibility, and responsive layout.
+        Check Astro 7 components, Tailwind v4 dark/light theme parity, accessibility, and responsive layout.
         Ensure no private infrastructure details, internal IPs, or secrets are included in public content.
     - path: "public/_headers"
       instructions: |

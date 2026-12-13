@@ -1,6 +1,6 @@
 ---
 name: malex-frontend
-description: Astro 6 components/pages, Tailwind CSS v4 tokens and @custom-variant dark mode, dual-theme Shiki syntax highlighting, and Playwright Dark/Light + 390x844 mobile verification. Use whenever editing src/layouts/, src/pages/, src/styles/, or public/.
+description: Astro 7 components/pages, Tailwind CSS v4 tokens and @custom-variant dark mode, dual-theme Shiki syntax highlighting, and Playwright Dark/Light + 390x844 mobile verification. Use whenever editing src/layouts/, src/pages/, src/styles/, or public/.
 ---
 
 # malex.tech Frontend Skill
@@ -8,7 +8,7 @@ description: Astro 6 components/pages, Tailwind CSS v4 tokens and @custom-varian
 Follow these conventions when editing Astro templates, Tailwind v4 styles, or client-side scripts.
 
 ## 1. Stack & Theme Architecture
-- **Astro 6 + Tailwind v4:** Tailwind is loaded via `@tailwindcss/vite` in `astro.config.mjs` and configured in `src/styles/global.css` (`@import "tailwindcss"`, `@plugin "@tailwindcss/typography"`). There is no `tailwind.config.js`.
+- **Astro 7 + Tailwind v4:** Tailwind is loaded via `@tailwindcss/vite` in `astro.config.mjs` and configured in `src/styles/global.css` (`@import "tailwindcss"`, `@plugin "@tailwindcss/typography"`). There is no `tailwind.config.js`.
 - **Dark Mode:** `src/styles/global.css` defines `@custom-variant dark (&:where(.dark, .dark *));`.
   - Keep the inline `<script is:inline>` theme initializer in `src/layouts/BaseLayout.astro` in `<head>` so Dark/Light mode renders without a flash on page load.
   - Colours come from tokens in `src/styles/global.css` (light on `:root`, dark on `html.dark`), exposed to Tailwind via `@theme inline` as `bg-bg`, `text-ink`, `text-ink-2`, `text-ink-3`, `border-line`, `bg-vermilion`, `bg-sage`, `bg-ochre`. Use tokens for every new surface, border, badge, and link so both themes stay in sync; reach for `dark:` only for genuinely mode-specific tweaks (e.g. icon swaps).
